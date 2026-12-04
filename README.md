@@ -1,3 +1,5 @@
+Licensing inquires: DI2Bot@GroundedDI.com. 
+
 # Grounded DI Desktop Builds
 
 A public evidence archive for Grounded DI LLC's local-first desktop prototypes, replay demonstrations, validation records, and visual build artifacts.
